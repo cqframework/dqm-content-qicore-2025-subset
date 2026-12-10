@@ -5,7 +5,7 @@
     <version value="2025.0.0-subset"/>
     <name value="DQMContentQICoreSubset"/>
     <title value="dQM QICore Content Subset Implementation Guide"/>
-    <status value="active"/>
+    <status value="retired"/>
     <experimental value="true"/>
     <date value="2025-08-25"/>
     <publisher value="cqframework"/>
